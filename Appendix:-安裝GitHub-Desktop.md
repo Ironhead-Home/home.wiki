@@ -46,4 +46,9 @@
   <kbd>
     <img src="https://github.com/Ironhead-Home/home/blob/main/how_to_install_github/09.png">
   </kbd>
+* GitHub可能會再寄一次六位數的認證碼到你的信箱, 請到信箱內找認證碼再輸入這個畫面即可完成認證.
+
+  <kbd>
+    <img src="https://github.com/Ironhead-Home/home/blob/main/how_to_install_github/12.png">
+  </kbd>
 * 接下來會在課堂上說明如何下載並同步專案的源碼
